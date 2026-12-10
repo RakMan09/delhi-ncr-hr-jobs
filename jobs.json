@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10T22:12:14+00:00",
+  "updated_at": "2026-12-10T22:22:29+00:00",
   "minimum_take_home": 35000,
   "six_day_minimum_take_home": 50000,
   "sources": {
-    "careerjet": 1346,
-    "glassdoor": 290,
-    "indeed": 277,
-    "linkedin": 19,
-    "naukri": 469
+    "careerjet": 1333,
+    "glassdoor": 288,
+    "indeed": 275,
+    "linkedin": 28,
+    "naukri": 470
   },
   "jobs": [
     {
@@ -225,7 +225,7 @@
       "title_match": "Target title",
       "region": "Noida",
       "location": "Noida, Uttar Pradesh",
-      "url": "https://jobviewtrack.com/v2/_izaNtflLfcftROPdtrckSOiyXkY58JKop5Nlh98tWnF07IJEyM2ZBD8y3Nu2TNPJk5uSF25FVsYCIr9AWFcBxf6r-vzKvaoerGuHIxIrkMMLFfm42ibjxKtLSsDeQMbAmOcw07CMUPTqRvprRJrsIwV3KvotZ_AoEy5Cau-0Bk6D6hOpSVDQP29ackXPRz0YsNqxLwr618giMHgm7mc-g",
+      "url": "https://jobviewtrack.com/v2/lu_gVFNxMHahdtfwyCpbOrmjLsz0YscJGfLy_sShQDb9eBSzyujTN7vdfI77_mgX1tmXp3M6hix3HRQaqrizgNoB2WK9wCgtabnvpw4zqqYVgJwmHH7_ilLXm_cjdtHUn-J447Sx2mmO6ZNJwiS15mse1jMKKyN_t_zPcwCbvGin8oz4orU1rljxKl4z6Gcq1Npic7OjqZQLIXeWzs9Ktw",
       "source": "careerjet",
       "posted_at": "2026-12-09",
       "pay": {
@@ -290,10 +290,7 @@
       "working_days": null,
       "schedule": "",
       "experience": null,
-      "expectations": [
-        "**Roles & Responsibilities**",
-        "* Manage and execute the end-to-end recruitment process for the JLG Vertical in line with business requirements."
-      ],
+      "expectations": [],
       "last_seen": "2026-12-10"
     },
     {
@@ -367,63 +364,8 @@
       "pay_confirmed": false,
       "working_days": null,
       "schedule": "",
-      "experience": 28,
-      "expectations": [
-        "Source and recruit candidates through CEIPAL, Dice, Monster, LinkedIn, and other platforms",
-        "Screen resumes and conduct initial candidate interviews"
-      ],
-      "last_seen": "2026-12-10"
-    },
-    {
-      "title": "Recruiter",
-      "company": "HCLTech",
-      "role": "Recruiter",
-      "title_match": "Target title",
-      "region": "Noida",
-      "location": "Noida, India",
-      "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010349220838",
-      "source": "glassdoor",
-      "posted_at": "2026-12-09",
-      "pay": {
-        "basis": "advertised",
-        "min": 28750.0,
-        "max": 45166.67
-      },
-      "pay_text": "INR 345000 - 542000 yearly",
-      "pay_confirmed": false,
-      "working_days": null,
-      "schedule": "",
       "experience": null,
-      "expectations": [
-        "This role supports the organization's hiring objectives by assisting in the recruitment process within the Talent Supply Chain function.",
-        "The individual contributes to sourcing, screening, and coordinating candidate interactions, ensuring a smooth and efficient recruitment experience for both candidates and internal stakeholders."
-      ],
-      "last_seen": "2026-12-10"
-    },
-    {
-      "title": "Talent Acquisition Specialist",
-      "company": "Air Liquide",
-      "role": "Talent Acquisition Specialist",
-      "title_match": "Target title",
-      "region": "Noida",
-      "location": "Noida, India",
-      "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010347341796",
-      "source": "glassdoor",
-      "posted_at": "2026-12-07",
-      "pay": {
-        "basis": "advertised",
-        "min": 27083.33,
-        "max": 66666.67
-      },
-      "pay_text": "INR 325000 - 800000 yearly",
-      "pay_confirmed": false,
-      "working_days": null,
-      "schedule": "",
-      "experience": 5,
-      "expectations": [
-        "By connecting great people with meaningful opportunities, you will help recruit for a variety of critical roles—focusing on operators, technicians, and specialized professionals—making a tangible difference in the succes",
-        "Joining our international Talent Acquisition community (CoE) means you will be supported in your professional growth from day one."
-      ],
+      "expectations": [],
       "last_seen": "2026-12-10"
     },
     {
@@ -470,12 +412,9 @@
       "pay_text": "INR 300000 - 450000 yearly",
       "pay_confirmed": false,
       "working_days": null,
-      "schedule": "Variable schedule",
-      "experience": 1,
-      "expectations": [
-        "**Profile: US IT Recruiter**",
-        "**Experience: 1 + yrs to 4 yrs**"
-      ],
+      "schedule": "",
+      "experience": null,
+      "expectations": [],
       "last_seen": "2026-12-10"
     },
     {
@@ -579,6 +518,32 @@
       "expectations": [
         "TALENT ACQUISITION & RECRUITMENT (70% FOCUS) HQ & Franchise Hiring:**",
         "* Drive end-to-end recruitment for corporate office vacancies as well as specialized boutique studio roles across expanding franchise locations."
+      ],
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "Senior HR Executive",
+      "company": "Ambrosia Natural Products India Pvt Ltd Greater Noida",
+      "role": "HR Executive",
+      "title_match": "Target title",
+      "region": "Noida",
+      "location": "Greater Noida, India",
+      "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010350210834",
+      "source": "glassdoor",
+      "posted_at": "2026-12-10",
+      "pay": {
+        "basis": "advertised",
+        "min": 18888.9,
+        "max": 38066.6
+      },
+      "pay_text": "INR 18888.9 - 38066.6 monthly",
+      "pay_confirmed": false,
+      "working_days": null,
+      "schedule": "",
+      "experience": 2,
+      "expectations": [
+        "We are looking for an HR executive that can handle our company’s recruiting, development, and learning management.",
+        "The other responsibilities of this role are making referral programs, overlooking the hiring processes, and updating the HR policies accordingly."
       ],
       "last_seen": "2026-12-10"
     },
@@ -693,7 +658,7 @@
       "title_match": "Target title",
       "region": "Noida",
       "location": "Noida(Sector 3), India",
-      "url": "https://www.naukri.com/job-listings-it-recruiter-accenture-client-experience-mandatory-bsl-placement-services-noida-1-to-5-years-101026014835",
+      "url": "https://www.naukri.com/job-listings-it-recruiter-accenture-client-experience-mandatory-bsl-placement-services-noida-1-to-5-years-051026029664",
       "source": "naukri",
       "posted_at": "2026-12-09",
       "pay": {
@@ -719,7 +684,7 @@
       "title_match": "Target title",
       "region": "Noida",
       "location": "Noida, Uttar Pradesh",
-      "url": "https://jobviewtrack.com/v2/Hbp8wR6nmiNoAt6zinpVWZD82Ukb73MlwFXT9kQwTKgi1bXduXRESMP_oXDmAYR2xvzcBFJxwoWCiMC9ZZe-MWpHv6nuk8loFvwTq4Jp6Vp5hDnTvS23vzbSgKnj8U542mq9-Fcvc_QdtpvKXBKBaG8ly_qxWoLiieQzUIVwTLl2AGnNDNlLPgueE7gDlXLi7vmIzDOrB0Bu98bnmIzf-g",
+      "url": "https://jobviewtrack.com/v2/hSEKDhPlCnHTBs-q7xnBpVDZ2Ke8bfnmLSVNbm8l6D9OfGOqrLP2bmV8LkC2woLsvpBA62KbdjcM22_QakrIvxAEgcXbcQ90jmG7M9fD54YG0lZaXP_laTqoDKuuOiTYJE1SkLdCv4_dPUM0qRn53beVzFLc1wqokrFv2GLvO1-rrCiJXIkMZhxsxqqyAgY288DhwjHk3-vtfKqByNN0ew",
       "source": "careerjet",
       "posted_at": "2026-12-10",
       "pay": null,
@@ -741,7 +706,7 @@
       "title_match": "Target title",
       "region": "Gurgaon",
       "location": "Gurgaon, Haryana",
-      "url": "https://jobviewtrack.com/v2/ayaxMH5RLt_hjFkAE_bC5dqzd5OrXMOF_rgt9S__OtMyaTtUpUdaocLZo1hOsloqlfRruRnfE5ntToux6N82-5A_8SpHn3IlaFs0-pEKsNy4eoTUn4rtiT4eg-G3HgVajfWz7-updeNjnU3teujuP3R7qzCI7ZRaaB5nyxnB4F8iTJ5mSklz01lHjkT6GnwgJIsegidJniHT1xdOhXzTfA",
+      "url": "https://jobviewtrack.com/v2/7hK6ndt-GpofPxxRbcSp6lrkGt1TGMhKRXfQ6zToEJc5PzFYKhy95IWH65D3U2nDPZZo1GnT7lCHAlEyBD_B8DMjt-R-vlkZl_U9pYKe6yqrNp35N4ZwQWeOsTT8jEvuR5AK-BtdJCYDoOIlL3IJE0LtBss0x3Typ-XUbgX5kk_swA0vzuD-dUoXAV3IL9j1TogNZp2JZKefEPUBTss1cw",
       "source": "careerjet",
       "posted_at": "2026-12-10",
       "pay": null,
@@ -850,20 +815,13 @@
       "url": "https://www.naukri.com/job-listings-talent-acquisition-specialist-gurgaon-imaginators-try-going-beyond-gurugram-6-to-9-years-101226027397",
       "source": "naukri",
       "posted_at": "2026-12-10",
-      "pay": {
-        "basis": "advertised",
-        "min": null,
-        "max": 333333.33
-      },
-      "pay_text": "Budget - Upto 40 LPA (Basis Last drawn salary)",
+      "pay": null,
+      "pay_text": "INR 1.5e+06 - 3e+06 yearly",
       "pay_confirmed": false,
       "working_days": null,
       "schedule": "",
-      "experience": 9,
-      "expectations": [
-        "7 Yrs - 9 Years - Talent Acquisition Experience in (Consulting+ Investment Banking) - Mandatory",
-        "**Required Candidate profile**"
-      ],
+      "experience": null,
+      "expectations": [],
       "last_seen": "2026-12-10"
     },
     {
@@ -882,36 +840,7 @@
       "working_days": null,
       "schedule": "",
       "experience": null,
-      "expectations": [
-        "**Your Role and Responsibilities:**",
-        "As a Recruitment Professional, you will be responsible for creating, developing, and executing strategic recruitment plans and activities."
-      ],
-      "last_seen": "2026-12-10"
-    },
-    {
-      "title": "Talent Acquisition Executive",
-      "company": "Roadexpress technology Pvt Ltd",
-      "role": "Talent Acquisition Executive",
-      "title_match": "Target title",
-      "region": "Gurgaon",
-      "location": "Gurgaon, India",
-      "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010350141280",
-      "source": "glassdoor",
-      "posted_at": "2026-12-10",
-      "pay": {
-        "basis": "advertised",
-        "min": null,
-        "max": 2500000000.0
-      },
-      "pay_text": "**CTC:** Up to ₹3,00,000 LPA",
-      "pay_confirmed": false,
-      "working_days": null,
-      "schedule": "",
-      "experience": 2,
-      "expectations": [
-        "**Experience:** 6 Months – 2 Years",
-        "We are looking for a proactive and result-oriented Talent Acquisition Executive to manage recruitment activities and support end-to-end hiring processes."
-      ],
+      "expectations": [],
       "last_seen": "2026-12-10"
     },
     {
@@ -947,7 +876,7 @@
       "title_match": "Target title",
       "region": "Delhi",
       "location": "New Delhi",
-      "url": "https://jobviewtrack.com/v2/Xw3YSfyJcbHM1fAA0Fn-gLeXNzXRABeuWFXpo-dqJ5eL24QPNCY35-khxaKVjweHOcEXLz2cy0Pt1MNWE7Xd3NVK5VHktT-WFdJO5EACflbiZ-RAMKA3imkMGIy5qgiT5KzGcIr8IKr2de9SoREn5iKWmf_6mO_kXLpXwZRS_p_UOJFRZJUKaX0O8AqL3s_EC_RRlDcG5Eux8wU_4-7EQw",
+      "url": "https://jobviewtrack.com/v2/DxAcimYaAcbF7UjAtvkzHABc13BH75JY7jEqCrKLd2GN3d6MO8h7qPC6jBlEX77GaGXLkFPZYU98ssrgcIDFSkjaaGT-6abfzdg_tpneQVFnmcfUWJ1VSJ01KjsafqTPmLH8Y8jp7_7m9mAfFO6HkkmMAZ-WMCFpmn-__0JkjR-1fstaDf5ldjpPlNbZgqDkUSZ2BAGdLXMJ-PVNauF8iA",
       "source": "careerjet",
       "posted_at": "2026-12-09",
       "pay": null,
@@ -969,7 +898,7 @@
       "title_match": "Target title",
       "region": "Noida",
       "location": "Noida, Uttar Pradesh",
-      "url": "https://jobviewtrack.com/v2/mAyrFzyvM-TAeV7nyGxavH-jBYZT6Hepaj1P2Dg6nhpOTkQLZ_OqpzOswKT7HtsC5ooeYBsXJOOoJeLFG0GvqJpHI-uuDxMikxp-r8F9wOgWPdzXu1Zv0OXqh-67Oi5psFkQVC9ukKfe-9NtxdVCM5R3yELV9K_ABoyYP1_FDtvpePJ91Lb-k9Yb975bDRZRoyEdpvjC4ajTtWhOYdix-Q",
+      "url": "https://jobviewtrack.com/v2/YrjNAsl7rYKkn4pKCgEdmot8CakgARfK6yDOiYf4YldV4yzMO8177jYzUC2SM_GB9LkTfrOnaXYrOsAf2lPeHffMc_VBxR9jQJ-eqwN-EXZsrK9mTQ3-K2iLQA64kCQ8xzemnXry0gIpOwp97u_iuAv1SnULdz_2ZiSBy7dRUOCgZsFYQlr5ikPh9zPGQ-ddjzztcTpL5t1_cX12epg4iQ",
       "source": "careerjet",
       "posted_at": "2026-12-09",
       "pay": null,
@@ -977,10 +906,10 @@
       "pay_confirmed": false,
       "working_days": null,
       "schedule": "",
-      "experience": 0,
+      "experience": null,
       "expectations": [
-        "Job Description: Recruiter ( Talent Acquisition ) Experience: 0-1 year (freshers welcome) Education: B.Tech / B...",
-        "We are looking for an enthusiastic, tech-savvy Recruiter to join our Talent Acquisition team."
+        "We are looking for an enthusiastic, tech-savvy Recruiter to join our Talent Acquisition team.",
+        "You will support the full recruitment lifecycle... to deadlines Good to Have Internship or project experience in HR, recruitment or sales Familiarity with LinkedIn Recruiter..."
       ],
       "last_seen": "2026-12-10"
     },
@@ -1019,10 +948,7 @@
       "working_days": null,
       "schedule": "",
       "experience": null,
-      "expectations": [
-        "* Strong experience in end-to-end technology hiring especially for product development environment.",
-        "* Understanding the requirements as regards the job profile and specifications of the company."
-      ],
+      "expectations": [],
       "last_seen": "2026-12-10"
     },
     {
@@ -1063,10 +989,7 @@
       "working_days": null,
       "schedule": "",
       "experience": null,
-      "expectations": [
-        "We are looking for an enthusiastic and organized Recruiter to manage basic recruitment and talent acquisition activities.",
-        "The candidate will be responsible for sourcing suitable profiles, screening CVs, coordinating interviews and ensuring regular follow-ups with candidates."
-      ],
+      "expectations": [],
       "last_seen": "2026-12-10"
     },
     {
@@ -1084,10 +1007,29 @@
       "pay_confirmed": false,
       "working_days": null,
       "schedule": "",
-      "experience": 4,
+      "experience": null,
+      "expectations": [],
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "Recruiter",
+      "company": "HCLTech",
+      "role": "Recruiter",
+      "title_match": "Target title",
+      "region": "Noida",
+      "location": "Noida, India",
+      "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010349220838",
+      "source": "glassdoor",
+      "posted_at": "2026-12-09",
+      "pay": null,
+      "pay_text": "",
+      "pay_confirmed": false,
+      "working_days": null,
+      "schedule": "",
+      "experience": null,
       "expectations": [
-        "**JOB TITLE: IT RECRUITER**",
-        "We are looking for an experienced IT Recruiter to manage end-to-end recruitment for technical positions across various technologies and domains."
+        "This role supports the organization's hiring objectives by assisting in the recruitment process within the Talent Supply Chain function.",
+        "The individual contributes to sourcing, screening, and coordinating candidate interactions, ensuring a smooth and efficient recruitment experience for both candidates and internal stakeholders."
       ],
       "last_seen": "2026-12-10"
     },
@@ -1106,11 +1048,8 @@
       "pay_confirmed": false,
       "working_days": null,
       "schedule": "",
-      "experience": 0,
-      "expectations": [
-        "**Role & responsibilities**",
-        "Industry: IT Staffing & Recruitment"
-      ],
+      "experience": null,
+      "expectations": [],
       "last_seen": "2026-12-10"
     },
     {
@@ -1190,7 +1129,7 @@
       "source": "glassdoor",
       "posted_at": "2026-12-09",
       "pay": null,
-      "pay_text": "INR 850000 - 1e+06 yearly",
+      "pay_text": "",
       "pay_confirmed": false,
       "working_days": null,
       "schedule": "",
@@ -1357,6 +1296,28 @@
     },
     {
       "title": "Talent Acquisition Specialist",
+      "company": "Air Liquide",
+      "role": "Talent Acquisition Specialist",
+      "title_match": "Target title",
+      "region": "Noida",
+      "location": "Noida, India",
+      "url": "https://www.glassdoor.co.in/job-listing/j?jl=1010347341796",
+      "source": "glassdoor",
+      "posted_at": "2026-12-07",
+      "pay": null,
+      "pay_text": "",
+      "pay_confirmed": false,
+      "working_days": null,
+      "schedule": "",
+      "experience": 5,
+      "expectations": [
+        "By connecting great people with meaningful opportunities, you will help recruit for a variety of critical roles—focusing on operators, technicians, and specialized professionals—making a tangible difference in the succes",
+        "Joining our international Talent Acquisition community (CoE) means you will be supported in your professional growth from day one."
+      ],
+      "last_seen": "2026-12-10"
+    },
+    {
+      "title": "Talent Acquisition Specialist",
       "company": "Airtel Payments Bank",
       "role": "Talent Acquisition Specialist",
       "title_match": "Target title",
@@ -1384,7 +1345,7 @@
       "title_match": "Target title",
       "region": "Delhi",
       "location": "Delhi",
-      "url": "https://jobviewtrack.com/v2/ChWU3rJTiqmA8bouDfzwgKUOOpOIhD9l9We7qE0oWU0YJEk46ipu7waSz4Shstma7DMETjeYpRUJ4GwinB4nvIvv6viKK0JDtHUoYMCNx5jKMlVtqVXEK9yz4H4ezelDOlqpmaTisSvki5Q7AYw6YzJe6aqYqG5WGC2nWn4dHaQpmEPJ0g58cneI8I2E2txtgfT9FEcdazs59N5uM2d1NA",
+      "url": "https://jobviewtrack.com/v2/zkJNaR7WqzD7-SxMEGa6gexpsvOJypSV_ShF36dMm3l0OmM0pekZK7pPPDk0Pt6B96tCjGtiQE7O8BQ9jVRpmjmXkDjjZV89FNZBYZlXopT-hH_kmpMSaDgHHKP1-BtN_ApvqLadMMJs52Uis-Zkbdie_YtAvLEFc1mg-mhsdLM1osvyAZ9tXpfwCMvkR4_1Vh30r_4DALc6mIH9dlBOcA",
       "source": "careerjet",
       "posted_at": "2026-12-06",
       "pay": null,
@@ -1394,8 +1355,8 @@
       "schedule": "",
       "experience": null,
       "expectations": [
-        "Required Skills - End-to-End Recruitment & Talent Acquisition .- Candidate Sourcing & Screening.- Interview Scheduling & Coordination... policies, statutory compliance, and employee relationship management.",
-        "Key Roles & Responsibilities 1."
+        ", attendance management, payroll coordination, employee engagement , and HR documentation.",
+        "Employee Relations & Engagement - Address employee queries and workplace concerns.- Coordinate employee ..."
       ],
       "last_seen": "2026-12-10"
     },
@@ -1406,7 +1367,7 @@
       "title_match": "Target title",
       "region": "Gurgaon",
       "location": "Gurgaon, Haryana",
-      "url": "https://jobviewtrack.com/v2/urj0AqVQ2qn33tGtNr34-nD1HLYD-lxqcJDhkSBMo1L-QyYMXz-ITvtokpEDLu96KLrvgJCL7lMNqIUbbddOTq3-JXbd3dre86VCavac9d62W7tVvN_mPKJmVlFH6vW8DS15Z4Kjm0Gkt_lJSipj0p52bONGfbwQkXt40wLeaj-RTojrrneduh7tDtSE6ZIB_IINNH4tbFNauLzKdKDDgg",
+      "url": "https://jobviewtrack.com/v2/0XcLdsMqF3OcXP-DEnuGdc_m80AQfVZ1EN2wND8uC1fYJvOoPAlMt-KGSzNC5mi3brw_Yw4r2MMaTYGOZKbUO6JiUflUCWHQMGFBqupqYlyjFQwnXDo1cm03-j2HMVUGc7vdyNw_bUqjSEf3NXnoTLAsnnEe_7CynIWPjKKt4NB4Il6PF8uxPgQ9gGr3qfHfmzh08AS_t-daBb47TFL17Q",
       "source": "careerjet",
       "posted_at": "2026-12-05",
       "pay": null,
@@ -1444,7 +1405,7 @@
       "title_match": "Target title",
       "region": "Noida",
       "location": "Noida, Uttar Pradesh",
-      "url": "https://jobviewtrack.com/v2/Vn2qAvqTdD-_GAh9em8Uuzw9eNQ9cAvQa0zaMJBvLipOHP5tP2pzxUQTswbMuVhIHQe83zdpU32DHEKnhZz5VDxwZGeYc7bQAoVvEmSwoz2f-v_CqwNkAjMF5CUvPIEuqt1yezYsSX9uu9xP6iCWRwocvDCRXxlFmNtQl1OKi7I_musnSs_kl3KIMch4utdlSLE3M0zITVew7OZWAYRxUQ",
+      "url": "https://jobviewtrack.com/v2/TpJkSPxj7o1Cm3tGXVEgt91DAB-hnHmP2V5bCEPAcUQz1gEasuZooCNmDwG98opd8KBIj9D3VkvntEI9V3wl-sUDRPCkntNuX3w_DKkRKj7YcCJOq24_baIcD_5K4ug7kcNjuB0jcKC5-8lGlNLmZt_ApcgYYmmfrS1dxkRJGa3iJzrHNOQ4WQXF1QLGqP_dRWx3JU-ZSJnjsxU4ktVMGg",
       "source": "careerjet",
       "posted_at": "2026-12-04",
       "pay": null,
@@ -1501,28 +1462,6 @@
       "last_seen": "2026-12-10"
     },
     {
-      "title": "HR Intern",
-      "company": "Tech Q Ware Technologies",
-      "role": "HR Intern",
-      "title_match": "Target title",
-      "region": "Noida",
-      "location": "Noida, India",
-      "url": "https://www.naukri.com/job-listings-hr-intern-tech-q-ware-technologies-private-limited-noida-0-to-1-years-041226501769",
-      "source": "naukri",
-      "posted_at": "2026-12-04",
-      "pay": null,
-      "pay_text": "",
-      "pay_confirmed": false,
-      "working_days": null,
-      "schedule": "",
-      "experience": null,
-      "expectations": [
-        "We are looking for a motivated and enthusiastic HR Intern to support our Human Resources team in day-to-day HR operations.",
-        "The ideal candidate should have good communication and interpersonal skills, a willingness to learn, and an interest in recruitment and HR management."
-      ],
-      "last_seen": "2026-12-10"
-    },
-    {
       "title": "HRO- US Recruiter",
       "company": "Genpact",
       "role": "Recruiter",
@@ -1551,7 +1490,7 @@
       "title_match": "Target title",
       "region": "Delhi",
       "location": "Delhi",
-      "url": "https://jobviewtrack.com/v2/oeZ0NvdS9JSgtatYFA315Dn0-gr5qnV539d2rrPhEoNu0r-7Tf-Q-M3-u4iFiWN9WxuaVxp4FjVnUfEyTVaFa5K5hWsxQXVQ0vh4KwRdiVCAUIDlmyTzHQB-xVBVKWg3pOIJUGh3oGFX1nUncSCXV8MCh0Y8BXyIfnsFVLxgmhduVCdlTJs0vd76HOKnv38rd2ajr1_B9olgNsrPNrvu1Q",
+      "url": "https://jobviewtrack.com/v2/E1ACpRXNUu1hiKmhchAPeexMndzF0c3HZR-5EJiQemEFdRkMGsls_8SoOancX0pnBCngQbILQeSMogLgvYIxCbT4s92M6SiiWO5JEzU6G0W9l6gxmkAUAkJ2aq2tDG3U8BzIHwgWHLvNElnvtfqLJwNxczXdcnN3CFqTduS4wN7XXlpsA8QAeahKvFenJxmLGVVY-_wMc8pLQk_l-ZvYPA",
       "source": "careerjet",
       "posted_at": "2026-12-03",
       "pay": null,
@@ -1566,13 +1505,32 @@
       "last_seen": "2026-12-10"
     },
     {
+      "title": "HR Intern",
+      "company": "Tech Q Ware Technologies",
+      "role": "HR Intern",
+      "title_match": "Target title",
+      "region": "Noida",
+      "location": "Noida, India",
+      "url": "https://www.naukri.com/job-listings-hr-intern-tech-q-ware-technologies-private-limited-noida-0-to-1-years-041226501769",
+      "source": "naukri",
+      "posted_at": "",
+      "pay": null,
+      "pay_text": "",
+      "pay_confirmed": false,
+      "working_days": null,
+      "schedule": "",
+      "experience": null,
+      "expectations": [],
+      "last_seen": "2026-12-10"
+    },
+    {
       "title": "Human Resources Officer",
       "company": "Socomec",
       "role": "Human Resources Executive",
       "title_match": "Related title",
       "region": "Delhi",
       "location": "New Delhi",
-      "url": "https://jobviewtrack.com/v2/bq3OIv_MSqOR931ZJGGzWq-0TOwAfhgwy90uGA8ZX78guETNcToeeGar6AMD6P27Z9BxRkg-roIqQyDV6IDXJV4ZsXtui4t4SqyFp4xvwC6nQ2WgNR1b2x6JcCLVNA0OQzZtIdlPkDlk0C8hogNS_FWIApEJ72cxlxMtX3OvlrvgrUtVsT4mYChvPV6SPvUq6IYJZaJ7Md4Cktjlvq-7Jw",
+      "url": "https://jobviewtrack.com/v2/Z8v_0Bc3GIR9VvMp3X5VGY87SeoWaKvyCysuXsKVwfbAjUZwB6DoyvP4OIYH9zn-7oKNyz7qHdiuQPj74F4IT0KZpADra8yDf_FifLuSESO4F_O7XWmeqGTOrXyhCczeM73k0oC3VsJDfiKlem2d_XeBu0UCEVkG-7N7EBKCL7S21ocQh3TKm8MEH-JEFNT5N137d_yQzsqWkPYGxA4ZGQ",
       "source": "careerjet",
       "posted_at": "2026-12-10",
       "pay": null,
@@ -1621,11 +1579,8 @@
       "pay_confirmed": false,
       "working_days": null,
       "schedule": "",
-      "experience": 5,
-      "expectations": [
-        "Fareportal is looking for a Recruiter to join our dynamic team and embark on a rewarding career journey, builds trusted relationships with business leaders, hiring managers, and HRBPs to influence and deliver talent acqu",
-        "Sourcing, screening, and interviewing candidates for open positions."
-      ],
+      "experience": null,
+      "expectations": [],
       "last_seen": "2026-12-10"
     },
     {
@@ -1679,7 +1634,7 @@
       "title_match": "Related title",
       "region": "Gurgaon",
       "location": "Gurgaon, Haryana",
-      "url": "https://jobviewtrack.com/v2/WwLWPMnnBBwbnS9Lg1WOuSTd4AflBxowOWJy_-LU7IrQFqqbPk90cR1WwvAVthRcbVRbF8EzyOJG-uDI4SBmtJpmKlfAmpeMqpaPkg4G0Xv9MAPIOAruNUIiAW4q2YwQsjeS9iwxO447fCwtnmrrdL2zpif9irQvODiv57pQ6MxDFemFVNWBIDQfXn_RsejVaY_xPdOj-2wqXMRNPmKr0A",
+      "url": "https://jobviewtrack.com/v2/BkUCPd6T3A4OBSb25iqCQXhWLWglcOQmRKvxBKID8QOX3XLC1wDyfJ8gO-C3HALrrGEIKeQ6fM1wKZ83Bu4hd8yHNPWEts11clBFbQ2h0DiO1SMAxHdh6bk4vu93c3ohW80KAyQM2aDtDQDjyr5jujFChsmcEOcHuZavmZjyjlqv1ItxUc3EhtjJyxSRkI-s5aT18ClR56Hzou4TfTxecQ",
       "source": "careerjet",
       "posted_at": "2026-12-09",
       "pay": null,
@@ -1959,7 +1914,7 @@
       "title_match": "Related title",
       "region": "Noida",
       "location": "Noida, Uttar Pradesh",
-      "url": "https://jobviewtrack.com/v2/6w2bDt-O5-HW1WARRnfLKKqh8CfAZFUXu8rwa1d1aJrbnUSMdkHF8htlEWhUvuBqtquUPs8v76kh_8k2EtwnVO1B05MIvLG_bGioeVUm2RrHl_OcLeotrbKl3qvZY5uY2LH44ZJu6meVhUW2nnewO8gwqyrdOPddSsbydcXb6-wvEAFgZHahU56aTZc-GsD1HWE5hTpixid6c2eVLC3rMA",
+      "url": "https://jobviewtrack.com/v2/ht-pTG8_6hT1sR9pK4qtUHbMn6UrWOIrafnqu0eyIvTNjnlWjrxpupVq38U6Q3p_iBYM1_vGFtYTH6Uen0QOZrcLVatMLFikXTPcppGZ5cAxvuCG6J2J9ayujYioOBMMnN8KmGSK0hYgHw-pjwOZjQHqtlw24gGXU_K7ZzkdAn37C31Aydw6b4o04DnXueH6nUe7AUTN3Wry-C-uPBVdHA",
       "source": "careerjet",
       "posted_at": "2026-12-04",
       "pay": null,
